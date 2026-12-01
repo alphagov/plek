@@ -1,3 +1,7 @@
+# 6.0.1
+
+* Update dependencies
+
 # CHANGELOG
 
 # 6.0.0
